@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Attendance Tracker</h1>
+    <p id="current-date"></p>
+    <p id="current-time"></p>
+  </header>
+
+  <main>
+    <!-- Attendance Inputs -->
+    <section class="card glass">
+      <h2>Today's Attendance</h2>
+      <div class="inputs">
+        <label>Punch In <input type="time" id="punchIn"></label>
+        <label>Break 1 Out <input type="time" id="break1Out"></label>
+        <label>Break 1 In <input type="time" id="break1In"></label>
+        <label>Break 2 Out <input type="time" id="break2Out"></label>
+        <label>Break 2 In <input type="time" id="break2In"></label>
+        <label>Break 3 Out <input type="time" id="break3Out"></label>
+        <label>Break 3 In <input type="time" id="break3In"></label>
+      </div>
+      <button id="startBreak">Start Break</button>
+      <button id="endBreak">End Break</button>
+    </section>
+
+    <!-- Summary Card -->
+    <section class="card glass">
+      <h2>Summary</h2>
+      <p>Required Work Time: <span id="requiredWork">8h</span></p>
+      <p>Total Break Time: <span id="breakTime">0m</span></p>
+      <p>Office Time: <span id="officeTime">8h</span></p>
+      <p>Expected Leave Time: <span id="leaveTime">--</span></p>
+      <p>Time Saved: <span id="timeSaved">--</span></p>
+      <p>Countdown: <span id="countdown">--</span></p>
+      <p>Worked Today: <span id="workedToday">--</span></p>
+    </section>
+  </main>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="history.html">History</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="settings.html">Settings</a>
+    <a href="about.html">About</a>
+  </nav>
+</body>
+</html>
